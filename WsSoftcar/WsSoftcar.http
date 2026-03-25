@@ -1,0 +1,6 @@
+@WsSoftcar_HostAddress = http://localhost:5166
+
+GET {{WsSoftcar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
